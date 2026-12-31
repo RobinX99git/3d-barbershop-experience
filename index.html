@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Borotva &amp; Fésű | Barbershop, Budapest</title>
+<meta name="description" content="Straight razor shaves, haircuts and beard work in Budapest. Haircut from 5 900 Ft.">
+<meta name="theme-color" content="#0c0805">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="img/shop-soft.webp" as="image">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#services">Skip to services and prices</a>
+
+<header class="top">
+  <a class="mark" href="#film" aria-label="Borotva &amp; Fésű, back to the top">Borotva <i>&amp;</i> Fésű</a>
+  <nav aria-label="Main">
+    <a href="#services"><span class="wide">Services</span><span class="slim">Prices</span></a>
+    <a href="#barbers">Barbers</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <button class="btn btn-s" type="button" data-book>Book a chair</button>
+</header>
+
+<main>
+<section class="film" id="film" aria-label="The razor">
+  <div class="stage">
+    <div class="bg bg-shop" aria-hidden="true"></div>
+    <div class="bg bg-chair" aria-hidden="true"></div>
+    <div class="bg-shade" aria-hidden="true"></div>
+    <div class="shaft" aria-hidden="true"></div>
+    <h1 class="word">Borotva</h1>
+    <canvas id="gl" role="img" aria-label="A vintage straight razor turning slowly under a warm spotlight"></canvas>
+    <div class="lens" aria-hidden="true"></div>
+
+    <div class="load" role="status"><i></i><span>Stropping the blade</span></div>
+
+    <div class="hero-copy" data-from="-1" data-to=".62">
+      <p class="line">Sharp looks.<br>Sharper craft.</p>
+      <button class="chip" type="button" data-book="haircut"><span>Haircut from</span><b>5&nbsp;900&nbsp;Ft</b></button>
+    </div>
+
+    <article class="cap cap-l" data-from="1.12" data-to="2.02">
+      <h2>The blade</h2>
+      <p>Hollow ground and stropped on leather before every client, then once more before the neck.</p>
+    </article>
+    <article class="cap cap-r" data-from="2.42" data-to="3.32">
+      <h2>The grip</h2>
+      <p>Two scales, balanced over the pivot. The weight does the work, so the hand can stay light.</p>
+    </article>
+    <article class="cap cap-l" data-from="3.72" data-to="4.62">
+      <h2>The finish</h2>
+      <p>Steel that has been used and looked after. We polish it. We never make it look new.</p>
+    </article>
+
+    <div class="cap cap-x" data-from="5.1" data-to="6.95">
+      <h2>Taken apart</h2>
+    </div>
+    <div class="labels" aria-label="Parts of the razor"></div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <figure class="s-photo"><img src="img/shave.webp" width="1600" height="1064" alt="A client lying back in the chair during a straight razor shave" loading="lazy"></figure>
+  <div class="s-list">
+    <h2 class="rise">What we do,<br>what it costs</h2>
+    <ul>
+      <li class="rise"><button type="button" data-book="haircut"><span class="n">Haircut</span><span class="p">5&nbsp;900&nbsp;Ft</span><span class="d">Hajvágás, 45 minutes. Scissors or clippers, wash and a razor-clean neck.</span></button></li>
+      <li class="rise"><button type="button" data-book="beard"><span class="n">Beard trim</span><span class="p">3&nbsp;900&nbsp;Ft</span><span class="d">Szakálligazítás, 25 minutes. Shape, length and oil, with the cheek line cut by blade.</span></button></li>
+      <li class="rise"><button type="button" data-book="shave"><span class="n">Hot towel shave</span><span class="p">6&nbsp;900&nbsp;Ft</span><span class="d">Forró törölközős borotválás, 40 minutes. Two towels, two passes, cold water to close.</span></button></li>
+      <li class="rise best"><button type="button" data-book="combo"><span class="n">Haircut <i>&amp;</i> beard</span><span class="p">8&nbsp;900&nbsp;Ft</span><span class="d">Haj és szakáll, 70 minutes in one sitting. 900&nbsp;Ft less than booking them apart.</span></button></li>
+    </ul>
+  </div>
+</section>
+
+<section class="barbers" id="barbers">
+  <h2 class="rise">Three chairs,<br>three pairs of hands</h2>
+  <div class="b-wall">
+    <figure class="b b1 rise"><div class="b-img"><img src="img/barber-mate.webp" width="1100" height="1375" alt="Máté, in a straw hat, white shirt and braces, combing a client's hair" loading="lazy"></div>
+      <figcaption><h3>Máté</h3><p>Scissor cuts and side partings. He will talk you out of a bad idea.</p><button class="link" type="button" data-book="haircut" data-barber="Máté">Book Máté</button></figcaption></figure>
+    <figure class="b b2 rise"><div class="b-img"><img src="img/barber-nora.webp" width="1100" height="1688" alt="Nóra, long brown hair and a striped shirt, looking straight at the camera" loading="lazy"></div>
+      <figcaption><h3>Nóra</h3><p>Fades and razor lines. Hers is the chair with the waiting list.</p><button class="link" type="button" data-book="combo" data-barber="Nóra">Book Nóra</button></figcaption></figure>
+    <figure class="b b3 rise"><div class="b-img"><img src="img/barber-bence.webp" width="1100" height="1450" alt="Bence, with a high pompadour and short beard, in front of a brick wall" loading="lazy"></div>
+      <figcaption><h3>Bence</h3><p>Hot towel shaves, beards and pompadours like his own.</p><button class="link" type="button" data-book="shave" data-barber="Bence">Book Bence</button></figcaption></figure>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <img class="v-bg" src="img/shop.webp" width="2400" height="1594" alt="The shop: brick walls, pendant lamps and three leather barber chairs" loading="lazy">
+  <div class="v-in">
+    <div class="v-addr rise">
+      <h2>Dob utca 118</h2>
+      <p>1077 Budapest, VII.<br>Ring the brass bell, the door sticks.</p>
+      <button class="btn" type="button" data-book>Book a chair</button>
+    </div>
+    <div class="v-hours rise">
+      <p class="now" data-now></p>
+      <table>
+        <caption class="sr">Opening hours</caption>
+        <tbody>
+          <tr data-d="1"><th scope="row">Monday</th><td>Closed</td></tr>
+          <tr data-d="2"><th scope="row">Tuesday</th><td>10:00 to 19:00</td></tr>
+          <tr data-d="3"><th scope="row">Wednesday</th><td>10:00 to 19:00</td></tr>
+          <tr data-d="4"><th scope="row">Thursday</th><td>10:00 to 20:00</td></tr>
+          <tr data-d="5"><th scope="row">Friday</th><td>10:00 to 20:00</td></tr>
+          <tr data-d="6"><th scope="row">Saturday</th><td>9:00 to 16:00</td></tr>
+          <tr data-d="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p class="f-mark">Borotva <i>&amp;</i> Fésű</p>
+  <p>A concept website. The barbershop, its people, prices and address are fictional.</p>
+  <p class="f-credit" id="credits">Razor: <a href="https://sketchfab.com/3d-models/vintage-straight-razor-classic-barbers-tool-6810084303194949baa67eddf4c82301">Vintage Straight Razor</a> by <a href="https://sketchfab.com/OVROO">OVROO</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Split into parts and compressed.</p>
+  <p>Photographs from <a href="https://unsplash.com/license">Unsplash</a> by Nathon Oski, Hannah Skelly and other contributors.</p>
+</footer>
+
+<dialog class="book" aria-labelledby="book-t">
+  <form method="dialog">
+    <button class="x" type="submit" value="close" aria-label="Close booking" formnovalidate><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    <h2 id="book-t">Book a chair</h2>
+    <label>Service
+      <select name="service">
+        <option value="haircut">Haircut, 5 900 Ft</option>
+        <option value="beard">Beard trim, 3 900 Ft</option>
+        <option value="shave">Hot towel shave, 6 900 Ft</option>
+        <option value="combo">Haircut &amp; beard, 8 900 Ft</option>
+      </select></label>
+    <label>Barber
+      <select name="barber"><option>Whoever is free</option><option>Máté</option><option>Nóra</option><option>Bence</option></select></label>
+    <div class="two">
+      <label>Day <input type="date" name="day" required></label>
+      <label>Time <select name="time"></select></label>
+    </div>
+    <p class="b-note" data-note aria-live="polite"></p>
+    <button class="btn" type="submit" value="send">Write the email</button>
+    <p class="b-foot">Opens your email app with the request filled in. Nothing is booked until we reply.</p>
+  </form>
+</dialog>
+
+<script src="js/vendor/three.bundle.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
